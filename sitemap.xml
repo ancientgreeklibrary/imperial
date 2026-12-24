@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ancientgreeklibrary.github.io/imperial/grws-antoninus-metamorphoses/index.html</loc></url>
+  <url><loc>https://ancientgreeklibrary.github.io/imperial/grws-antoninus-metamorphoses/text.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/index.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/ogc000182/index.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/ogc000182/sec-nausiphanes-diels-fvs2-0123.html</loc></url>
@@ -2187,6 +2189,8 @@
   <url><loc>https://ancientgreeklibrary.github.io/imperial/ogc003973/sec-westermann1845.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/ogc003979/index.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/ogc003979/sec-westermann1845.html</loc></url>
+  <url><loc>https://ancientgreeklibrary.github.io/imperial/pd-sulpicius-maximus/index.html</loc></url>
+  <url><loc>https://ancientgreeklibrary.github.io/imperial/pd-sulpicius-maximus/text.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/tlg0004-tlg001/book-1.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/tlg0004-tlg001/book-10.html</loc></url>
   <url><loc>https://ancientgreeklibrary.github.io/imperial/tlg0004-tlg001/book-2.html</loc></url>
